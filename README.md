@@ -66,7 +66,7 @@ The post step has access to the main step's execution result through saved state
 
 ## Development
 
-This action is built with Node.js 20 and uses the GitHub Actions toolkit.
+This action is built with Node.js 26 and uses the GitHub Actions toolkit.
 
 ### Setup
 

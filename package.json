@@ -21,7 +21,7 @@
     "@actions/github": "^6.0.0"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=26"
   },
   "devDependencies": {
     "@vercel/ncc": "^0.38.3"
